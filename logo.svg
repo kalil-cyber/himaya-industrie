@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 140">
+<g transform="translate(8,8)">
+<path d="M55 4 L104 20 V58 C104 90 82 110 55 120 Z" fill="#e4002b"/>
+<path d="M55 4 L6 20 V58 C6 90 28 110 55 120 Z" fill="#111111"/>
+<path d="M24 82 V60 L40 50 V60 L55 50 V60 L70 50 V60 L86 48 V82 Z" fill="#ffffff"/>
+<rect x="30" y="66" width="8" height="8" fill="#111111"/><rect x="47" y="66" width="8" height="8" fill="#111111"/><rect x="64" y="66" width="8" height="8" fill="#e4002b"/>
+</g>
+<text x="136" y="82" font-family="Inter Display, Inter, Arial" font-weight="800" font-size="74" fill="#111111" letter-spacing="-1">HIMAYA</text>
+<text x="139" y="120" font-family="Inter, Arial" font-weight="600" font-size="27" fill="#e4002b" letter-spacing="6">INDUSTRIE</text>
+</svg>
